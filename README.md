@@ -11,6 +11,10 @@ Built by a QA Lead & Project Manager who uses Claude Code and AI agents daily.
 
 ---
 
+![Workflow](screenshots/workflow.svg)
+
+---
+
 ## What's inside
 
 - Prompt library for test design
@@ -29,6 +33,7 @@ Browse the folders, copy the prompts, adapt them to your domain, and start shipp
 - `/prompts` — Ready-to-use prompts
 - `/docs` — Strategies and methodologies
 - `/examples` — Real scenarios
+- `/screenshots` — Visuals
 
 ## Quick Start
 
