@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+  <rect width="1000" height="400" fill="#0f172a"/>
+  <text x="40" y="50" font-family="system-ui" font-size="22" font-weight="700" fill="#f8fafc">AI QA Workflow</text>
+  <rect x="40" y="80" width="180" height="60" rx="8" fill="#3b82f6"/>
+  <text x="70" y="115" font-family="system-ui" font-size="14" fill="white">User Story</text>
+  <text x="240" y="115" font-family="system-ui" font-size="20" fill="#94a3b8">→</text>
+  <rect x="280" y="80" width="180" height="60" rx="8" fill="#8b5cf6"/>
+  <text x="310" y="115" font-family="system-ui" font-size="14" fill="white">AI Prompt</text>
+  <text x="480" y="115" font-family="system-ui" font-size="20" fill="#94a3b8">→</text>
+  <rect x="520" y="80" width="180" height="60" rx="8" fill="#22c55e"/>
+  <text x="550" y="115" font-family="system-ui" font-size="14" fill="white">Test Cases</text>
+  <text x="720" y="115" font-family="system-ui" font-size="20" fill="#94a3b8">→</text>
+  <rect x="760" y="80" width="180" height="60" rx="8" fill="#f97316"/>
+  <text x="790" y="115" font-family="system-ui" font-size="14" fill="white">Automation</text>
+</svg>

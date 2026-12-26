@@ -3,13 +3,17 @@
 > Practical strategies, prompts, and patterns for AI-native quality engineering.
 
 ![Playbook](https://img.shields.io/badge/type-playbook-blueviolet)
-![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 A living collection of battle-tested approaches for using AI in modern quality engineering — from test generation to risk-based testing and smart regression.
 
 Built by a QA Lead & Project Manager who uses Claude Code and AI agents daily.
 
 ---
+
+## Screenshots
+
+![Workflow](screenshots/workflow-example.svg)
 
 ![Workflow](screenshots/workflow.svg)
 
@@ -27,6 +31,14 @@ Built by a QA Lead & Project Manager who uses Claude Code and AI agents daily.
 ## How to use it
 
 Browse the folders, copy the prompts, adapt them to your domain, and start shipping better quality faster.
+
+## Example Workflow
+
+1. Take a user story
+2. Use `/prompts/test-generation.md` with Claude
+3. Get Gherkin + risk table
+4. Convert high-priority cases to Playwright
+5. Review with the team
 
 ## Sections
 
