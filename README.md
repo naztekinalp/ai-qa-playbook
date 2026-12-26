@@ -1,26 +1,30 @@
 # AI-QA Playbook
 
-> Practical patterns for AI-native quality engineering.
+<p align="center">
+  <img src="https://img.shields.io/badge/type-playbook-blueviolet" alt="Playbook">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
+</p>
 
-![Playbook](https://img.shields.io/badge/type-playbook-blueviolet)
-![License](https://img.shields.io/badge/license-MIT-blue)
-
-A collection of prompts, workflows, and examples for using LLMs effectively in modern quality work — test design, risk analysis, smart regression, and release decisions.
-
-Built from daily use of Claude Code and AI agents as a QA Lead.
+<p align="center">
+  <strong>Practical patterns for AI-native quality engineering.</strong>
+</p>
 
 ---
 
-## What's inside
+A collection of prompts, workflows, and examples for using LLMs effectively in modern quality work — test design, risk analysis, smart regression, and release decisions.
+
+Built from daily use of Claude and AI agents as a QA Lead.
+
+## What's Inside
 
 - Ready-to-use prompt library
 - Risk-based testing patterns with AI
 - Test generation workflows
 - Smart regression strategies
 - Real examples (Gherkin, Playwright, release summaries)
-- Claude Code integration notes
+- Integration notes for common tools
 
-## How to use
+## How to Use
 
 Browse `/prompts`, copy what fits, adapt to your domain, and apply it.
 
@@ -34,9 +38,9 @@ Browse `/prompts`, copy what fits, adapt to your domain, and apply it.
 
 ## Quick Start
 
-Open `/prompts/test-generation.md`, paste into Claude or Claude Code, add your story, and generate cases.
+Open `/prompts/test-generation.md`, paste into Claude, add your story, and generate cases.
 
-## Who it's for
+## Who It's For
 
 - QA Leads building AI-assisted processes
 - Teams adopting LLMs in their quality workflow
@@ -47,6 +51,10 @@ Open `/prompts/test-generation.md`, paste into Claude or Claude Code, add your s
 - More domain-specific examples (fintech, e-commerce, SaaS)
 - Integration guides for Playwright and API testing
 - Community contributions
+
+## License
+
+MIT
 
 ---
 
