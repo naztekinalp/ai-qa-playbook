@@ -1,72 +1,54 @@
 # AI-QA Playbook
 
-> Practical strategies, prompts, and patterns for AI-native quality engineering.
+> Practical patterns for AI-native quality engineering.
 
 ![Playbook](https://img.shields.io/badge/type-playbook-blueviolet)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-A living collection of battle-tested approaches for using AI in modern quality engineering — from test generation to risk-based testing and smart regression.
+A collection of prompts, workflows, and examples for using LLMs effectively in modern quality work — test design, risk analysis, smart regression, and release decisions.
 
-Built by a QA Lead & Project Manager who uses Claude Code and AI agents daily.
-
----
-
-## Screenshots
-
-![Workflow](screenshots/workflow-example.svg)
-
-![Workflow](screenshots/workflow.svg)
+Built from daily use of Claude Code and AI agents as a QA Lead.
 
 ---
 
 ## What's inside
 
-- Prompt library for test design
-- Risk-based testing with AI
-- LLM-powered test generation patterns
+- Ready-to-use prompt library
+- Risk-based testing patterns with AI
+- Test generation workflows
 - Smart regression strategies
-- Real-world examples (Playwright, Gherkin, release decisions)
-- Claude Code workflows
+- Real examples (Gherkin, Playwright, release summaries)
+- Claude Code integration notes
 
-## How to use it
+## How to use
 
-Browse the folders, copy the prompts, adapt them to your domain, and start shipping better quality faster.
+Browse `/prompts`, copy what fits, adapt to your domain, and apply it.
 
 ## Example Workflow
 
-1. Take a user story
-2. Use `/prompts/test-generation.md` with Claude
-3. Get Gherkin + risk table
-4. Convert high-priority cases to Playwright
-5. Review with the team
-
-## Sections
-
-- `/prompts` — Ready-to-use prompts
-- `/docs` — Strategies and methodologies
-- `/examples` — Real scenarios
-- `/screenshots` — Visuals
+1. Take a user story or change
+2. Use a prompt from `/prompts/test-generation.md`
+3. Get structured Gherkin + risk table
+4. Convert high-priority cases to automation
+5. Review and refine with the team
 
 ## Quick Start
 
-1. Open `/prompts/test-generation.md`
-2. Paste into Claude / Claude Code
-3. Add your user story
-4. Get structured test cases
-
-## Roadmap
-
-- [ ] More domain-specific examples (fintech, e-commerce, SaaS)
-- [ ] Video walkthroughs
-- [ ] Community contributions
-- [ ] Integration guides (Playwright, Cypress, API testing)
+Open `/prompts/test-generation.md`, paste into Claude or Claude Code, add your story, and generate cases.
 
 ## Who it's for
 
-- QA Leads building AI-first processes
+- QA Leads building AI-assisted processes
 - Teams adopting LLMs in their quality workflow
-- Anyone who wants practical, not theoretical, AI for testing
+- Anyone who wants practical (not theoretical) AI for testing
+
+## Roadmap
+
+- More domain-specific examples (fintech, e-commerce, SaaS)
+- Integration guides for Playwright and API testing
+- Community contributions
 
 ---
 
-**By Naz Tekinalp** — Sharing what actually works in AI-assisted quality engineering.
+**Naz Tekinalp**  
+Sharing what actually works in AI-assisted quality engineering.
